@@ -4,7 +4,7 @@
 
 I'm a founder and product owner. I decide what gets built and why, write the rules every builder must follow, direct teams of AI agents and AI coding tools to do the building, review every change before it ships, and put the result in front of real people. I don't hand-write most of the code, and I say so openly. My work is the product thinking, the system design, the judgment calls and the quality bar.
 
-**Based in New York · [LinkedIn](https://www.linkedin.com/in/aleshabuckins) · [digna.dev](https://digna.dev) · [ORCID](https://orcid.org/0009-0005-2060-5052)**
+**Based in New York · [LinkedIn](https://www.linkedin.com/in/aleshabuckins) · [Digna film](https://youtu.be/X6aGtFlO_MQ) · [ORCID](https://orcid.org/0009-0005-2060-5052)**
 
 ---
 
@@ -12,7 +12,7 @@ I'm a founder and product owner. I decide what gets built and why, write the rul
 
 | | |
 |---|---|
-| **Live product** | **Digna**, a payments app launched solo in six days for the Meta Global AI Developer Hackathon (startup track) |
+| **Launched product** | **Digna**, a payments app launched solo in six days for the Meta Global AI Developer Hackathon (startup track); paused for now |
 | **Platform** | An **AI app-building studio** (in stealth) where a team of AI agents plans, designs, builds and safety-checks an app, with a person approving each key step |
 | **Research** | **Mirror Learning**, an original method for training AI models, tested in fair head-to-head races with every result published |
 | **Free tool** | **[Row Power Compare](https://alesha234.github.io/row-power-compare/)**, a public calculator that compares three ways to power a row of AI racks, sized to the electrical code |
@@ -24,7 +24,7 @@ I'm a founder and product owner. I decide what gets built and why, write the rul
 ## Projects
 
 ### Digna · *Your money's good here.*
-**Founder & Product Owner · Oct 2026 – present · Live at [digna.dev](https://digna.dev)**
+**Founder & Product Owner · Oct 2026 – present · Paused for now: the live site is offline. Watch the film below to see it in action.**
 
 [![Watch the Digna film (2:40)](media/digna-film-poster.jpg)](https://youtu.be/X6aGtFlO_MQ)
 
@@ -34,7 +34,7 @@ I'm a founder and product owner. I decide what gets built and why, write the rul
 
 **What I built.** Digna works from **payday**. When your paycheck arrives, Digna sets aside what your bills need, and **one Digna Card** pays them, putting each payment on the right bill, up to the limit you set. Whatever's left is yours to spend. It's your own money, not a loan: no credit check, no interest, no debt. And if a place ever says no, Digna tells you why and what to do next.
 
-**What it does today** (with practice money, clearly labeled on every page):
+**What it does** (with practice money, clearly labeled on every page):
 - **Snap a bill:** upload a photo or PDF, and AI reads who it's from, how much and when it's due, then files it in the right category.
 - **A payday plan:** choose how much of each paycheck goes to Digna. Bills come first, then your plans, and the rest is free to spend.
 - **One card that sorts itself:** when you pay, Digna matches who is charging, how much and when to the right bill. If it guesses wrong, one tap moves it, and Digna remembers next time.
@@ -201,6 +201,6 @@ An original method for teaching new AI models **faster and more accurately**. Th
 
 I'm open to roles in **AI product management** and **building AI-powered products and workflows**, and to conversations with partners interested in Digna.
 
-**[Connect with me on LinkedIn](https://www.linkedin.com/in/aleshabuckins)** · **[Try Digna](https://digna.dev)**
+**[Connect with me on LinkedIn](https://www.linkedin.com/in/aleshabuckins)** · **[Watch the Digna film](https://youtu.be/X6aGtFlO_MQ)**
 
 *Product code is kept private. This page describes the work, not its inner workings.*
